@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>四方邮局 · Fourfold Post</title>
+<link rel="stylesheet" href="post.css">
+</head>
+<body>
+<header>
+<div class="brand"><svg viewBox="0 0 54 34" aria-hidden="true"><g transform="skewX(-12)" fill="currentColor"><path d="M18 4h35L35 18zm0 4 17 14 18-14v22H18Z"/><path d="M3 7h12v3H3zm6 7h6v3H9zM1 21h14v3H1z"/></g></svg>Fourfold Post</div>
+<nav>
+<button id="album"><svg viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>集邮册 <span id="count">0 / 4</span></button>
+<button id="about"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v5m0-9v1"/></svg>关于</button>
+</nav>
+</header>
+<main>
+<div class="intro">
+<h1>四方邮局<svg class="postmark" viewBox="0 0 190 112" aria-hidden="true">
+<defs><path id="arc" d="M15 56a41 41 0 1 1 82 0"/><path id="arc2" d="M9 56a47 47 0 0 0 94 0"/></defs>
+<g stroke="currentColor" fill="none" stroke-width="2.3"><circle cx="56" cy="56" r="53"/><circle cx="56" cy="56" r="35"/>
+<path id="w" d="M92 39c34 19 56-17 95 0"/><use href="#w" y="11"/><use href="#w" y="22"/><use href="#w" y="33"/></g>
+<g fill="currentColor"><text><textPath href="#arc" startOffset="50%">FOURFOLD</textPath></text><text><textPath href="#arc2" startOffset="50%">AIR MAIL</textPath></text>
+<path d="M31 53h6l5 5 10-4-6-19 5-1 12 17 13-3q11 1 3 6l-16 5-7 19-5 1 2-18-11 2-5 4z"/>
+<circle cx="12" cy="57" r="2.6"/><circle cx="100" cy="57" r="2.6"/></g></svg></h1>
+<p>选一枚邮票，寄往另一个世界。</p></div>
+<div class="rack">
+<a href="tide/index.html" data-site="tide" aria-label="潮汐来信，海岸影志"><article><div><img src="tide/stamp.webp" alt="浪花与灯塔"><b>80<small>分</small></b></div><h2>潮汐来信<span>TIDAL MAIL</span></h2></article></a>
+<a href="signal/index.html" data-site="signal" aria-label="星际电台，电子音乐"><article><div><img src="signal/stamp.webp" alt="太空中的黑胶唱片"><b>120<small>分</small></b></div><h2>星际电台<span>ORBIT FM</span></h2></article></a>
+<a href="mori/index.html" data-site="mori" aria-label="山野时光，森林专注钟"><article><div><img src="mori/stamp.webp" alt="阳光下的山林与帐篷"><b>60<small>分</small></b></div><h2>山野时光<span>MORI TIME</span></h2></article></a>
+<a href="press/index.html" data-site="press" aria-label="怪猫印社，海报工坊"><article><div><img src="press/stamp.webp" alt="戴墨镜的黑猫"><b>100<small>分</small></b></div><h2>怪猫印社<span>CAT PRESS</span></h2></article></a>
+</div>
+<div class="actions"><button id="random"><svg viewBox="0 0 24 24" aria-hidden="true"><g transform="rotate(-15 12 12)"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M8 8h.2m3.8 4h.2m3.8 4h.2" stroke-width="3"/></g></svg>随机出发</button>
+<svg class="flight" viewBox="0 0 225 90" aria-hidden="true"><path stroke-dasharray="4 6" d="M2 44C56 89 122 67 112 38S59 54 109 66Q150 76 184 35"/><path d="m165 19 55-16-24 43-7-19-24-8 55-16-31 24-4 15 9-7"/></svg></div>
+</main>
+<footer><span>© FOURFOLD POST</span><i></i><span>寄自互联网的某个角落</span></footer>
+<dialog id="note"><form method="dialog"><button aria-label="关闭">×</button></form><h2></h2><div id="detail"></div></dialog>
+<script src="post.js"></script>
+</body></html>

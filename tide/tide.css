@@ -1,0 +1,22 @@
+body{background:#fcfbf7;color:#133c60;padding:0 5%;display:flex;flex-direction:column;font-family:Georgia,"Noto Serif CJK SC","Songti SC",serif}
+header,section,footer,article{display:flex;align-items:center;justify-content:space-between}
+header,footer{padding:22px 0;font-family:Arial,sans-serif}header{border-bottom:1px solid}strong{letter-spacing:.18em;font-size:14px}main{margin:auto 0}
+section{padding:3.4vh 0;align-items:end}
+h1,h2,figure,p{margin:0}h1{font-size:clamp(60px,7.7vw,146px);line-height:1.25;font-weight:500;letter-spacing:.12em}
+.issue{text-align:right;display:grid;gap:5px}.issue em{font-size:clamp(26px,2.75vw,52px);line-height:1}.issue span{letter-spacing:.25em;font-size:14px}
+figure{overflow:hidden;height:clamp(280px,40vh,580px);background:#a9c9dc}
+figure img{width:100%;height:100%;object-fit:cover;object-position:86% 50%;display:block;animation:reveal .7s}
+@keyframes reveal{from{opacity:.3;transform:scale(1.03)}}
+article{padding:4vh 0;gap:3vw;align-items:start}
+time,footer span{font:13px monospace;letter-spacing:.14em}
+article h2{font-size:clamp(24px,2.3vw,40px);letter-spacing:.08em;margin-top:8px;font-weight:500}
+article p{max-width:26em;line-height:2.1;font-size:clamp(16px,1.18vw,22px);letter-spacing:.05em}
+nav{display:flex;gap:1.6vw}
+nav button{white-space:nowrap;padding-bottom:8px;color:#5c7282}
+nav button[aria-pressed=true],nav button:hover{border-bottom:2px solid;color:#153955;font-weight:bold}
+footer{border-top:1px solid #133c6055}
+#read{padding:9px 25px;border:1px solid;border-radius:40px;letter-spacing:.1em}#read:hover{background:#133c60;color:white}
+dialog{width:min(540px,90vw);padding:clamp(26px,4vw,60px);border:none;background:#fffdf5;color:inherit}dialog::backdrop{background:#06203e88}
+dialog p{margin:34px 0;line-height:2.2;white-space:pre-line}dialog img{float:right;width:70px;transform:rotate(7deg)}dialog button{position:absolute;right:14px;top:0;font:30px Arial;padding:6px}
+@media(max-width:850px){article{flex-wrap:wrap;gap:20px}article p{order:3;max-width:none}nav{gap:18px}.issue em{font-size:20px}h1{font-size:8vw}}
+@media(max-width:620px){header,footer{padding:16px 0}h1{font-size:12vw}.issue em{display:none}.issue span{font-size:12px;letter-spacing:.04em}figure{height:41svh}figure img{object-position:var(--pos,89%) center}article{padding:24px 0}nav{gap:13px;font-size:14px}article h2{font-size:20px}footer span{font-size:11px;letter-spacing:0}#read{font-size:14px;padding:8px 16px}}

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>星际电台 · Orbit FM</title><link rel="stylesheet" href="../shared.css"><link rel="stylesheet" href="signal.css"></head>
+<body>
+<header><b>✦ &nbsp;ORBIT FM</b><a class="home" href="../index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>四方邮局</a></header>
+<main>
+<div class="turntable" aria-hidden="true"><div class="record"><div></div></div><span>✦</span><span>✧</span></div>
+<section>
+<div class="station"><i></i><span id="status">等待接入</span><span id="frequency"></span></div>
+<h1>星际电台</h1>
+<div class="channels" aria-label="电台频道">
+<button><strong>月球漫步</strong><span>LUNAR WALK</span></button>
+<button><strong>霓虹引力</strong><span>NEON GRAVITY</span></button>
+<button><strong>深空漂流</strong><span>DEEP DRIFT</span></button>
+</div>
+<div class="player">
+<button id="play" aria-label="播放"><svg viewBox="0 0 24 24"><path d="M6 3L21 12L6 21Z"/></svg></button>
+<canvas width="480" height="96" aria-hidden="true"></canvas>
+<label><svg viewBox="0 0 24 24"><path d="M2 9h5l6-5v16l-6-5H2zM17 8q4 4 0 8m3-11q6 7 0 14" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><input type="range" aria-label="音量" min="0" max="100" value="45"></label>
+</div></section>
+</main>
+<footer><span>实时合成音乐</span><span id="bpm"></span><span id="elapsed">00:00</span></footer>
+<script src="../shared.js"></script><script src="signal.js"></script></body></html>

@@ -1,0 +1,22 @@
+body{background:#fbe8b3 url(meadow.webp) 50% 70%/cover no-repeat;color:#193f32;display:flex;flex-direction:column;padding:0 4vw;min-height:max(100svh,610px)}
+header,header div,nav,.controls,.controls button{display:flex;justify-content:center;align-items:center}
+header{padding:3.5vh 0;justify-content:space-between}
+header div{font:bold 22px "Songti SC","Noto Serif CJK SC",serif;letter-spacing:.12em;gap:14px}
+svg{stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;width:23px}
+header div svg{width:46px;stroke-width:3}
+main{text-align:center;margin:clamp(12px,4.5vh,65px) auto 0}
+nav{width:max-content;margin:auto;border:1px solid #25422d66;border-radius:40px;padding:4px}
+nav button{border-radius:36px;padding:7px 22px;font-size:15px}
+nav button[aria-pressed=true],#go{background:#203f31;color:#fffadd}
+output{display:block;font:clamp(100px,17.5vh,220px)/1.32 Georgia,serif;font-variant-numeric:tabular-nums;letter-spacing:-.045em;padding-right:.045em}
+.controls{gap:18px}
+.controls button{height:50px;width:50px;border:1px solid #203f3180;border-radius:50%;background:#fff3ce9e}
+#go{border-radius:50px;width:165px;font-weight:bold;letter-spacing:.15em}
+.controls button:hover,nav button:hover{box-shadow:0 0 0 3px #203f3120}
+#sound[aria-pressed=true]{background:#45745d;color:white}
+p{margin:18px auto;font-size:15px;letter-spacing:.12em;width:fit-content;background:#fff2c8dd;border-radius:40px;padding:5px 15px}
+p:empty{display:none}
+footer{margin:auto auto 4vh;background:#143325dd;color:#fff9d8;padding:9px 22px;border-radius:28px;font-size:14px;letter-spacing:.08em}
+footer b{font-size:17px}
+@media(max-width:740px){body{background-position:78% 50%;padding:0 6%}header div{font-size:18px;gap:8px}header div svg{width:36px}nav button{padding:7px 14px;font-size:14px}output{font-size:clamp(84px,24vw,144px);line-height:1.55}main{margin-top:8vh}.controls{gap:12px}#go{width:140px}}
+@media(max-height:690px){main{margin-top:5px}output{font-size:90px}header{padding:15px 0}}

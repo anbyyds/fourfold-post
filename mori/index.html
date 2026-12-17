@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>山野时光 · Mori Time</title><link rel="stylesheet" href="../shared.css"><link rel="stylesheet" href="mori.css"></head>
+<body>
+<header><div><svg viewBox="0 0 56 36" aria-hidden="true"><path d="M2 33 22 4l10 15 6-10 16 24ZM14 16l8 3 5-6m-5 20 10-14"/></svg>山野时光</div><a class="home" href="../index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>四方邮局</a></header>
+<main>
+<nav aria-label="计时模式"><button>专注 25</button><button>深潜 50</button><button>休息 5</button></nav>
+<output role="timer" aria-live="off">25:00</output>
+<div class="controls"><button id="sound" aria-label="开启林间风声" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M3 9h9a3 3 0 1 0-3-3m-6 7h15a3 3 0 1 0-3-3M5 17h8a2 2 0 1 1-2 2"/></svg></button>
+<button id="go">开始专注</button>
+<button id="reset" aria-label="重置计时"><svg viewBox="0 0 24 24"><path d="M4 10a8.5 8.5 0 1 1 1 7M4 4v6h6"/></svg></button></div>
+<p role="status"></p>
+</main>
+<footer>今日专注 &nbsp; <b>0</b> &nbsp; 分钟</footer>
+<script src="../shared.js"></script><script src="mori.js"></script></body></html>
